@@ -1,0 +1,15 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Estimated Calories Burned</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Result</h2>
+        <p><strong>Estimated Calories Burned:</strong> {{ calories }} kcal</p>
+        <a href="/">Estimate Again</a>
+    </div>
+</body>
+</html>
